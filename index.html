@@ -443,26 +443,43 @@ footer span {
 
         <!-- NEW ECLIPSE LOGO -->
 
-        <svg viewBox="0 0 100 100" fill="none"
-             xmlns="http://www.w3.org/2000/svg">
-            <defs>
-                <linearGradient id="moon" x1="15" y1="10"
-                    x2="85" y2="90">
-                    <stop stop-color="#8FFFF2"/>
-                    <stop offset="1" stop-color="#00BFAE"/>
-                </linearGradient>
-            </defs>
+       
+<svg viewBox="0 0 160 160" fill="none"
+     xmlns="http://www.w3.org/2000/svg"
+     aria-label="Eclipse Crescent Moon">
 
-            <path d="M65 9
-            C35 8 12 32 12 61
-            C12 82 28 94 48 94
-            C68 94 85 78 89 59
-            C76 73 54 73 41 59
-            C27 45 37 19 65 9Z"
-            fill="url(#moon)"/>
+  <circle cx="80" cy="80" r="78" fill="#000"/>
 
-            <circle cx="76" cy="24" r="4" fill="#65FFF0"/>
-        </svg>
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      values="-5 80 80;5 80 80;-5 80 80"
+      dur="12s"
+      repeatCount="indefinite"/>
+
+    <circle cx="73" cy="78" r="43" fill="#fff"/>
+    <circle cx="96" cy="62" r="39" fill="#000"/>
+  </g>
+
+  <g fill="#fff">
+    <circle cx="30" cy="40" r="2">
+      <animate attributeName="opacity"
+        values=".3;1;.3" dur="3s"
+        repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="125" cy="35" r="2">
+      <animate attributeName="opacity"
+        values="1;.35;1" dur="2.4s"
+        repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="130" cy="112" r="1.8"/>
+    <circle cx="35" cy="119" r="1.5"/>
+    <circle cx="108" cy="137" r="1"/>
+  </g>
+</svg>
 
         <div class="brand-name">
             ECLIPSE<span>.</span>
